@@ -1,0 +1,82 @@
+{
+  "markers": [
+    {
+      "id": "pittsburgh",
+      "name": "Pittsburgh, Pennsylvania",
+      "tagline": "Steel and Strikes",
+      "years": "1889–1892",
+      "icon": "gear",
+      "image": "assets/pittsburgh.jpg",
+      "facts": [
+        "Pittsburgh was the home of Andrew Carnegie's steel empire. By 1889, Carnegie Steel made more steel than any other company in the world.",
+        "Carnegie used a strategy called vertical integration. He owned every step of the process — the iron mines, the railroads, and the mills — so no one else got a cut of his profits.",
+        "In 1892, workers at his Homestead plant went on strike. Manager Henry Clay Frick locked them out and brought in armed Pinkerton guards.",
+        "A gun battle broke out on the river, and men died on both sides. Then 8,500 state soldiers arrived, broke the strike, and crushed the workers' union."
+      ]
+    },
+    {
+      "id": "chicago",
+      "name": "Chicago, Illinois",
+      "tagline": "The Fight for the Eight-Hour Day",
+      "years": "May 1886",
+      "icon": "fist",
+      "image": "assets/chicago.jpg",
+      "facts": [
+        "Chicago was where the railroads met the stockyards and meatpacking plants — and it became the center of the labor movement.",
+        "In May 1886, workers held a rally at Haymarket Square to demand an eight-hour workday. Someone threw a bomb into the police ranks, killing an officer. Police fired back, and several workers died.",
+        "Eight anarchists were put on trial. They were convicted mostly for their speeches, not for proof they threw the bomb. Four were executed.",
+        "The Haymarket Affair made many Americans afraid of labor unions. The Knights of Labor, one of the biggest unions in the country, never recovered."
+      ]
+    },
+    {
+      "id": "great-plains",
+      "name": "The Great Plains",
+      "tagline": "Land Taken in the West",
+      "years": "1887–1934",
+      "icon": "feather",
+      "image": "assets/great-plains.jpg",
+      "facts": [
+        "The Great Plains were home to Native nations whose land and way of life were under direct attack by the federal government.",
+        "The Dawes Act of 1887 broke up shared tribal land into small family plots. The government called the rest 'surplus' and sold it to white settlers and railroads.",
+        "Between 1887 and 1934, land held by Native nations fell from 138 million acres to just 48 million acres.",
+        "The Dawes Act, paired with forced boarding schools, was designed to erase Native culture. It was a federal policy that caused deep and lasting harm to Native nations."
+      ]
+    },
+    {
+      "id": "ellis-island",
+      "name": "Ellis Island, New York Harbor",
+      "tagline": "New Arrivals in the East",
+      "years": "Opened 1892",
+      "icon": "ship",
+      "image": "assets/ellis-island.jpg",
+      "facts": [
+        "Ellis Island opened in 1892 and became the main gateway for the 'New Immigration' — millions of people from Southern and Eastern Europe, including Italy, Greece, Poland, and Russia.",
+        "Many were Catholic or Jewish, arrived with little money, and spoke no English.",
+        "They took the hardest, lowest-paid factory jobs and settled in tight-knit city neighborhoods where they could help each other.",
+        "Their arrival sparked nativism — prejudice from native-born Americans who feared the newcomers because they seemed culturally different."
+      ]
+    },
+    {
+      "id": "san-francisco",
+      "name": "San Francisco & the West Coast",
+      "tagline": "A Door Slammed Shut",
+      "years": "1882 · made permanent 1902",
+      "icon": "gate",
+      "image": "assets/san-francisco.jpg",
+      "facts": [
+        "Chinese immigrants had built much of the western transcontinental railroad. But when the economy turned bad, they were blamed for unemployment.",
+        "In 1882, Congress passed the Chinese Exclusion Act — the first U.S. law to ban immigration based on race and nationality.",
+        "The law stopped Chinese laborers from entering the country for ten years, and it barred Chinese immigrants already here from ever becoming citizens.",
+        "It was renewed and made permanent in 1902. It was a law rooted in racism, and it split families apart for a generation."
+      ]
+    }
+  ],
+  "tourOrder": ["pittsburgh", "chicago", "great-plains", "ellis-island", "san-francisco"],
+  "tourFrames": {
+    "pittsburgh": "Steel and strikes…",
+    "chicago": "…the fight for the eight-hour day…",
+    "great-plains": "…land taken in the West…",
+    "ellis-island": "…new arrivals in the East…",
+    "san-francisco": "…and a door slammed shut in the West."
+  }
+}
